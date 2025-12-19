@@ -1,0 +1,101 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #333;
+  margin: 0;  
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 200px;
+  border-radius: 30px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  max-width: 150px;
+  width:100%; 
+  margin:200px;
+  margin-top:130px;
+
+}
+
+.text-diplay{
+  font-size: 2.5rem;
+  margin-top: 10px;
+  text-transform:uppercase;
+  border-bottom: 2px solid #764ba2;
+  letter-spacing:4px;
+  transition: all 0.3s ease;
+  background: linear-gradient(90deg, rgb(120, 245, 168) 50%, red 50%);
+  background-size: 200% 200%;
+  background-position: right;
+  color:white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.btn { 
+  background:  linear-gradient(to bottom, #0c269a, #765c91);
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  border:solid 2px linear-gradient(to bottom, #765c91, #0c269a);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding:20px 30px;
+  color: #fff;
+  outline:none;
+}
+
+.btn:hover {
+  background: linear-gradient(to bottom,  #765c91, #0c269a);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.932);
+  transform: translateY(3px);
+}
+
+.btn:active {
+  transform: translateY(10px);
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 40px 25px;
+    }
+    
+    .display-text {
+        font-size: 4rem;
+        margin-bottom: 40px;
+    }
+    
+    .toggle{
+        padding: 16px 40px;
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 100px 20px;
+    }
+    
+    .display-text {
+        font-size: 3rem;
+        margin-bottom: 35px;
+        letter-spacing: 2px;
+    }
+    
+    .toggle{
+        padding: 14px 35px;
+        font-size: 1rem;
+        width: 100%;
+        max-width: 250px;
+    }
+}
